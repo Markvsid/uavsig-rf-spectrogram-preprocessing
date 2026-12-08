@@ -1,0 +1,46 @@
+[
+  {
+    "capture": "A",
+    "source_file": "drone_2000_02.mat",
+    "event": 1,
+    "center_MHz": 2436.5106387050173,
+    "bandwidth_MHz": 9.827958009066151,
+    "start_ms": 0.00318,
+    "end_ms": 2.69504,
+    "interior_height": 259,
+    "interior_width": 96
+  },
+  {
+    "capture": "A",
+    "source_file": "drone_2000_02.mat",
+    "event": 2,
+    "center_MHz": 2436.5096011702644,
+    "bandwidth_MHz": 9.819439432395939,
+    "start_ms": 2.85692,
+    "end_ms": 5.24288,
+    "interior_height": 229,
+    "interior_width": 96
+  },
+  {
+    "capture": "B",
+    "source_file": "drone_3000_02.mat",
+    "event": 1,
+    "center_MHz": 2446.4908711430007,
+    "bandwidth_MHz": 9.789700467400962,
+    "start_ms": 1.05022,
+    "end_ms": 2.7692799999999997,
+    "interior_height": 163,
+    "interior_width": 96
+  },
+  {
+    "capture": "B",
+    "source_file": "drone_3000_02.mat",
+    "event": 2,
+    "center_MHz": 2446.491665614556,
+    "bandwidth_MHz": 9.812338581852146,
+    "start_ms": 4.50172,
+    "end_ms": 5.24288,
+    "interior_height": 68,
+    "interior_width": 96
+  }
+]

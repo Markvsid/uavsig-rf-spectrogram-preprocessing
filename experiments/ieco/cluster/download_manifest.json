@@ -1,0 +1,968 @@
+{
+  "dataset_doi": "10.25346/S6/LVRRAE",
+  "version": "4.0",
+  "budget_bytes": 450000000000,
+  "raw_bytes": 32173920761,
+  "files": [
+    {
+      "file_id": 42742,
+      "filename": "drone_0001_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 325891733,
+      "md5": "33705b0738ae47225b163c56cd477694",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 0
+    },
+    {
+      "file_id": 42787,
+      "filename": "drone_0001_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 329622606,
+      "md5": "1f985e79514b6db10d249d33960e3e65",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 1
+    },
+    {
+      "file_id": 42795,
+      "filename": "drone_0001_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 327786128,
+      "md5": "69b557677366a5f420e1172f373f2aec",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 2
+    },
+    {
+      "file_id": 42781,
+      "filename": "drone_0001_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 337971664,
+      "md5": "afe841f78264b05c86b34453c27dfa0b",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 3
+    },
+    {
+      "file_id": 42732,
+      "filename": "drone_0001_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 339100187,
+      "md5": "a89a1251bd2d330e25e1990ba9d11961",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 4
+    },
+    {
+      "file_id": 42776,
+      "filename": "drone_0001_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332047074,
+      "md5": "60e0a105a835c5ec4bd6a0de290e4394",
+      "transmitter_id": "drone_4",
+      "channel": 1,
+      "replicate": 5
+    },
+    {
+      "file_id": 42708,
+      "filename": "drone_0002_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335305324,
+      "md5": "99a24a80f30e1c70463da534a0c8677b",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 0
+    },
+    {
+      "file_id": 42710,
+      "filename": "drone_0002_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 339210534,
+      "md5": "4b45effcb7203d0db0750e8842e5e5fe",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 1
+    },
+    {
+      "file_id": 42765,
+      "filename": "drone_0002_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 338972361,
+      "md5": "82f4b58e10be06b14cd975a209934a3c",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 2
+    },
+    {
+      "file_id": 42754,
+      "filename": "drone_0002_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 330629289,
+      "md5": "339579ca03eb73e3a19839ffc5d52f2b",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 3
+    },
+    {
+      "file_id": 42771,
+      "filename": "drone_0002_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 340962271,
+      "md5": "f533a5c300d8a58f7c01e2dea191899f",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 4
+    },
+    {
+      "file_id": 42729,
+      "filename": "drone_0002_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 338385933,
+      "md5": "cca6751277fb92460c00c19954afe3d5",
+      "transmitter_id": "drone_4",
+      "channel": 2,
+      "replicate": 5
+    },
+    {
+      "file_id": 42797,
+      "filename": "drone_0003_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 331319008,
+      "md5": "21c2ad2d35ff2b0f0380984a3d72f05f",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 0
+    },
+    {
+      "file_id": 42718,
+      "filename": "drone_0003_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 330025864,
+      "md5": "20a64271b29257ff57cc7e9b1de3d603",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 1
+    },
+    {
+      "file_id": 42779,
+      "filename": "drone_0003_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336537494,
+      "md5": "2828126acbb6902277f89d7d47eaf176",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 2
+    },
+    {
+      "file_id": 42772,
+      "filename": "drone_0003_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334242002,
+      "md5": "4eadc3711517d464dc4e6681d1c38ace",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 3
+    },
+    {
+      "file_id": 42745,
+      "filename": "drone_0003_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 338191930,
+      "md5": "d1ec6a800eb50658b72415ba357e1c05",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 4
+    },
+    {
+      "file_id": 42734,
+      "filename": "drone_0003_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 338655621,
+      "md5": "f30b8027e29098981db659203c8ef6a5",
+      "transmitter_id": "drone_4",
+      "channel": 3,
+      "replicate": 5
+    },
+    {
+      "file_id": 42768,
+      "filename": "drone_0004_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 341735068,
+      "md5": "789af4b986527a70fb3e805a607bdcab",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 0
+    },
+    {
+      "file_id": 42714,
+      "filename": "drone_0004_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 341676481,
+      "md5": "c8a39e959e094132abac797dc33a94dd",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 1
+    },
+    {
+      "file_id": 42711,
+      "filename": "drone_0004_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328826872,
+      "md5": "a77a9f7b6edb33ecc3b1802feaa38935",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 2
+    },
+    {
+      "file_id": 42777,
+      "filename": "drone_0004_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 329265673,
+      "md5": "aa1495c4723cd87a359b64a80fb3f9e9",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 3
+    },
+    {
+      "file_id": 42761,
+      "filename": "drone_0004_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 341295914,
+      "md5": "3c8599fc2806cc5526995447055e5118",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 4
+    },
+    {
+      "file_id": 42775,
+      "filename": "drone_0004_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 341577073,
+      "md5": "2be21a9bfcdc4ebba8b1fe3b121493b8",
+      "transmitter_id": "drone_4",
+      "channel": 4,
+      "replicate": 5
+    },
+    {
+      "file_id": 42798,
+      "filename": "drone_0010_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 331540095,
+      "md5": "38ec39e30310746343cfc8118de5924e",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 0
+    },
+    {
+      "file_id": 42778,
+      "filename": "drone_0010_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342246207,
+      "md5": "226f21713f32ff63908a88bfab41dd22",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 1
+    },
+    {
+      "file_id": 42784,
+      "filename": "drone_0010_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336381237,
+      "md5": "8947eee6ce65789a17c1c14508e54bcd",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 2
+    },
+    {
+      "file_id": 42735,
+      "filename": "drone_0010_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334578243,
+      "md5": "32ff30177b6416f369f3ebce9ce301ee",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 3
+    },
+    {
+      "file_id": 42728,
+      "filename": "drone_0010_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 348457283,
+      "md5": "48cf1e6fa75e774fd30df64cdf375367",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 4
+    },
+    {
+      "file_id": 42752,
+      "filename": "drone_0010_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 343143679,
+      "md5": "942e0a830dd40a1a7b5d094c3b3f2bca",
+      "transmitter_id": "drone_3",
+      "channel": 1,
+      "replicate": 5
+    },
+    {
+      "file_id": 42757,
+      "filename": "drone_0020_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332863432,
+      "md5": "53c7e0b7e8241884b15f3612110737d2",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 0
+    },
+    {
+      "file_id": 42719,
+      "filename": "drone_0020_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 330241521,
+      "md5": "c9db1fa553407192b63c35c7533c1cc9",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 1
+    },
+    {
+      "file_id": 42755,
+      "filename": "drone_0020_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 327860826,
+      "md5": "d92cfca99dce4b5802cf4dac76d90f9e",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 2
+    },
+    {
+      "file_id": 42744,
+      "filename": "drone_0020_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 340497480,
+      "md5": "4ebcf3c3bdc3c0dadbf2ec80f0a69449",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 3
+    },
+    {
+      "file_id": 42748,
+      "filename": "drone_0020_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 333930980,
+      "md5": "e9a8c5f9a2a1a49e743c7ae0d30cd52e",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 4
+    },
+    {
+      "file_id": 42766,
+      "filename": "drone_0020_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342804863,
+      "md5": "7f2f23aa126d25437f92632a43618c38",
+      "transmitter_id": "drone_3",
+      "channel": 2,
+      "replicate": 5
+    },
+    {
+      "file_id": 42730,
+      "filename": "drone_0030_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 333157983,
+      "md5": "75cb72c88074957c33f15045e6f10c0c",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 0
+    },
+    {
+      "file_id": 42749,
+      "filename": "drone_0030_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336159671,
+      "md5": "e02d9186351f69032e8e10d771c36a18",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 1
+    },
+    {
+      "file_id": 42727,
+      "filename": "drone_0030_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 350400693,
+      "md5": "8378fd2e05b920a127133cf107a36c8d",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 2
+    },
+    {
+      "file_id": 42764,
+      "filename": "drone_0030_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 323297162,
+      "md5": "0ee7cd5d02d78885c90d72e2871e602b",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 3
+    },
+    {
+      "file_id": 42782,
+      "filename": "drone_0030_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 339822356,
+      "md5": "87248465e73ab8106687d1f4c5fab243",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 4
+    },
+    {
+      "file_id": 42743,
+      "filename": "drone_0030_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 337016699,
+      "md5": "0988f85cb289a1832562d2c065111723",
+      "transmitter_id": "drone_3",
+      "channel": 3,
+      "replicate": 5
+    },
+    {
+      "file_id": 42751,
+      "filename": "drone_0040_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 340412191,
+      "md5": "af1f0f7625a7bfa8022a6cedd1b00891",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 0
+    },
+    {
+      "file_id": 42712,
+      "filename": "drone_0040_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 344824837,
+      "md5": "46d22d149295fb88bf01120ef83f5815",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 1
+    },
+    {
+      "file_id": 42707,
+      "filename": "drone_0040_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 339895595,
+      "md5": "9ca004d3ad9cf256d1c3120898986c5d",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 2
+    },
+    {
+      "file_id": 42723,
+      "filename": "drone_0040_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335071525,
+      "md5": "d7eb757cde3746002262b79561439ac2",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 3
+    },
+    {
+      "file_id": 42783,
+      "filename": "drone_0040_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 346314161,
+      "md5": "abe9af4b719d023400ea00ed85948ca0",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 4
+    },
+    {
+      "file_id": 42788,
+      "filename": "drone_0040_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 348575885,
+      "md5": "038a2637002d0212cc06d7c6feeda424",
+      "transmitter_id": "drone_3",
+      "channel": 4,
+      "replicate": 5
+    },
+    {
+      "file_id": 42716,
+      "filename": "drone_0100_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332786339,
+      "md5": "7464d5d99601baf027132ab79d8e12d0",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 0
+    },
+    {
+      "file_id": 42724,
+      "filename": "drone_0100_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 333975728,
+      "md5": "de86ed78457c860b16ee9b47f34dce8e",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 1
+    },
+    {
+      "file_id": 42733,
+      "filename": "drone_0100_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332993206,
+      "md5": "d0202d611891ba0ed7e05449f5ac79f1",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 2
+    },
+    {
+      "file_id": 42790,
+      "filename": "drone_0100_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 327419799,
+      "md5": "bb691d9286fb93c4f484f3037fb008db",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 3
+    },
+    {
+      "file_id": 42747,
+      "filename": "drone_0100_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336915945,
+      "md5": "a98b35d343d740f452ad17c3cc7a9367",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 4
+    },
+    {
+      "file_id": 42770,
+      "filename": "drone_0100_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 325592641,
+      "md5": "014d8cbfb9cb4d32d042fc34e3ce1728",
+      "transmitter_id": "drone_2",
+      "channel": 1,
+      "replicate": 5
+    },
+    {
+      "file_id": 42791,
+      "filename": "drone_0200_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342805800,
+      "md5": "bae5089bc38aabe9f86d7cfd17b99a49",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 0
+    },
+    {
+      "file_id": 42750,
+      "filename": "drone_0200_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336747037,
+      "md5": "65dd312a1c26647e66a5f6304006be49",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 1
+    },
+    {
+      "file_id": 42722,
+      "filename": "drone_0200_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332233134,
+      "md5": "8a1d3630129516059be358c871805ba0",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 2
+    },
+    {
+      "file_id": 42767,
+      "filename": "drone_0200_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335003721,
+      "md5": "2039fe418eb1f422ad2ac0459df853e5",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 3
+    },
+    {
+      "file_id": 42725,
+      "filename": "drone_0200_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 339610988,
+      "md5": "581cbc28efb33be6d8e1ae170ec2ae90",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 4
+    },
+    {
+      "file_id": 42786,
+      "filename": "drone_0200_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 333152774,
+      "md5": "6e99c903cbf47120228c832542016617",
+      "transmitter_id": "drone_2",
+      "channel": 2,
+      "replicate": 5
+    },
+    {
+      "file_id": 42704,
+      "filename": "drone_0300_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 330858132,
+      "md5": "880cfc0f2ed377db97d188c31fe5e908",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 0
+    },
+    {
+      "file_id": 42792,
+      "filename": "drone_0300_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 325862534,
+      "md5": "3887747efc314985c3153d057d8e94bb",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 1
+    },
+    {
+      "file_id": 42736,
+      "filename": "drone_0300_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 319645103,
+      "md5": "cf97175f02d166fd1302bcf17035cba6",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 2
+    },
+    {
+      "file_id": 42793,
+      "filename": "drone_0300_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342453616,
+      "md5": "a97573b4e92312c179d3c992f0c2180b",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 3
+    },
+    {
+      "file_id": 42769,
+      "filename": "drone_0300_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328315994,
+      "md5": "4c9e91f5179e5108e867ca7d0fe61b9d",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 4
+    },
+    {
+      "file_id": 42796,
+      "filename": "drone_0300_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328802847,
+      "md5": "f5eb195f949364e3bf821228b77e7340",
+      "transmitter_id": "drone_2",
+      "channel": 3,
+      "replicate": 5
+    },
+    {
+      "file_id": 42741,
+      "filename": "drone_0400_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334321338,
+      "md5": "0f4014261ecb6b1795ced1497af72f51",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 0
+    },
+    {
+      "file_id": 42773,
+      "filename": "drone_0400_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334996168,
+      "md5": "c936f1c947c0755d25375b02334ecea1",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 1
+    },
+    {
+      "file_id": 42753,
+      "filename": "drone_0400_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 333689516,
+      "md5": "507c7b9ef5b3bd63b3db45f9718f4bf5",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 2
+    },
+    {
+      "file_id": 42709,
+      "filename": "drone_0400_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336537721,
+      "md5": "df2691f9f36954a2fffb10d8255633e2",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 3
+    },
+    {
+      "file_id": 42717,
+      "filename": "drone_0400_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334579855,
+      "md5": "8021662968cf8ce38839e69686124835",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 4
+    },
+    {
+      "file_id": 42737,
+      "filename": "drone_0400_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 338237233,
+      "md5": "475814304bb7011adc33ef9b94dc884b",
+      "transmitter_id": "drone_2",
+      "channel": 4,
+      "replicate": 5
+    },
+    {
+      "file_id": 42713,
+      "filename": "drone_1000_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 331393400,
+      "md5": "b12ba5b9518fdac7daa1c2d2f0c21071",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 0
+    },
+    {
+      "file_id": 42720,
+      "filename": "drone_1000_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328417360,
+      "md5": "74e5ae018f84337d2b0c54b16c0b4bfa",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 1
+    },
+    {
+      "file_id": 42780,
+      "filename": "drone_1000_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335090374,
+      "md5": "01f004bb0e974e41ee2e0dcf5c7eb560",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 2
+    },
+    {
+      "file_id": 42726,
+      "filename": "drone_1000_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334374994,
+      "md5": "1b8aa753ae02cc60fcf393a2c106118f",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 3
+    },
+    {
+      "file_id": 42739,
+      "filename": "drone_1000_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 343513579,
+      "md5": "2f612bb194421ba2b7f521f2773d49e6",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 4
+    },
+    {
+      "file_id": 42703,
+      "filename": "drone_1000_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334343749,
+      "md5": "4c5c231ef429fccc33900e9430e76830",
+      "transmitter_id": "drone_1",
+      "channel": 1,
+      "replicate": 5
+    },
+    {
+      "file_id": 42756,
+      "filename": "drone_2000_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328305113,
+      "md5": "ae874789aee24d124bda4737f3873adb",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 0
+    },
+    {
+      "file_id": 42721,
+      "filename": "drone_2000_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 329911920,
+      "md5": "33a65653607dfd04a2b2effa0691e568",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 1
+    },
+    {
+      "file_id": 42762,
+      "filename": "drone_2000_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332310633,
+      "md5": "9b66bac782ed61c324f8b58fb08d1738",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 2
+    },
+    {
+      "file_id": 42763,
+      "filename": "drone_2000_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 322623454,
+      "md5": "124e761597fb47ccf8690f53376276b4",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 3
+    },
+    {
+      "file_id": 42760,
+      "filename": "drone_2000_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342921792,
+      "md5": "3ac89e103e4f9cb70c9a236e769c6cb9",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 4
+    },
+    {
+      "file_id": 42740,
+      "filename": "drone_2000_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335337674,
+      "md5": "e163ba9376664c1531fd4133ac75b026",
+      "transmitter_id": "drone_1",
+      "channel": 2,
+      "replicate": 5
+    },
+    {
+      "file_id": 42785,
+      "filename": "drone_3000_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 340410867,
+      "md5": "dca634b4d32cd513631e10571bee6691",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 0
+    },
+    {
+      "file_id": 42731,
+      "filename": "drone_3000_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 329117547,
+      "md5": "f2b977b44d38a1bf55d31c1da0fce1fc",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 1
+    },
+    {
+      "file_id": 42758,
+      "filename": "drone_3000_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 336786280,
+      "md5": "78f3d5cc60698aa754409b6c2407b216",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 2
+    },
+    {
+      "file_id": 42774,
+      "filename": "drone_3000_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 345971500,
+      "md5": "b608b371b8bea63b9476d454d635d65d",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 3
+    },
+    {
+      "file_id": 42705,
+      "filename": "drone_3000_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 326930165,
+      "md5": "367e975fc134f63476413c744588efff",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 4
+    },
+    {
+      "file_id": 42715,
+      "filename": "drone_3000_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 342779980,
+      "md5": "de378f20d5ba51c01504e19786325ef4",
+      "transmitter_id": "drone_1",
+      "channel": 3,
+      "replicate": 5
+    },
+    {
+      "file_id": 42738,
+      "filename": "drone_4000_00.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 332967009,
+      "md5": "056b30953580079e42f9de20e78f93d9",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 0
+    },
+    {
+      "file_id": 42746,
+      "filename": "drone_4000_01.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 330079424,
+      "md5": "56c4e8fa24651213281c058c81a9c385",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 1
+    },
+    {
+      "file_id": 42759,
+      "filename": "drone_4000_02.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 334127191,
+      "md5": "49d07c6d8692ec2f719bde9778faef78",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 2
+    },
+    {
+      "file_id": 42706,
+      "filename": "drone_4000_03.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 335693672,
+      "md5": "c929b138d3b62aeabbfc958d93e65a8e",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 3
+    },
+    {
+      "file_id": 42794,
+      "filename": "drone_4000_04.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 326058971,
+      "md5": "87fa71393cf3933f935bec3eabbd8cb6",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 4
+    },
+    {
+      "file_id": 42789,
+      "filename": "drone_4000_05.mat",
+      "directory": "one_drone/2024-05-09",
+      "size": 328188236,
+      "md5": "392c32c659cb3792c78e520886a5a6d3",
+      "transmitter_id": "drone_1",
+      "channel": 4,
+      "replicate": 5
+    }
+  ]
+}

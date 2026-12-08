@@ -1,0 +1,3 @@
+source_path,capture_id,group_id,transmitter_id,identity_verified,partition,fold,segments
+../../../Results/CLAHE/segment_001/drone/data/input.mat,drone_2000_02,unknown_session_2000,,false,development,0,1
+../../../Results/CLAHE/drone_3000_02/segment_001/drone/data/input.mat,drone_3000_02,unknown_session_3000,,false,development,1,1

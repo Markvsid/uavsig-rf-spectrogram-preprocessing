@@ -1,0 +1,53 @@
+{
+  "scope": "First 5.24288 ms of each source; all existing 36 filter applications plus 4 baselines",
+  "source_files": [
+    {
+      "domain": "linear",
+      "sample": "controller",
+      "input": "Results/CLAHE/segment_001/controller/data/input.mat",
+      "processed": "Results/CLAHE/segment_001/controller/data/processed.mat",
+      "input_sha256": "f14869c7bf84b991ebea285fdf18eb4648f86e077dae32811a123f8dd0138b5a",
+      "processed_sha256": "e2a84ae7304cb897f944e5f1f38003ff0f8467802694da6c54f492e341cc4d7f"
+    },
+    {
+      "domain": "linear",
+      "sample": "drone",
+      "input": "Results/CLAHE/segment_001/drone/data/input.mat",
+      "processed": "Results/CLAHE/segment_001/drone/data/processed.mat",
+      "input_sha256": "b2faf18d6bbe55341f6655bbc7ed5a55429538d8e7ba16d066c2b699269df65b",
+      "processed_sha256": "ebb205bf46b991e60d0048daa25f8e1ef2a33c9c44dd86607c93a084be7a49da"
+    },
+    {
+      "domain": "db",
+      "sample": "controller",
+      "input": "Results/CLAHE/segment_001/db_visualization/controller/data/input.mat",
+      "processed": "Results/CLAHE/segment_001/db_visualization/controller/data/processed.mat",
+      "input_sha256": "9b0ed276a3083e0b858e4d53f6f7c27a3444d2dbf409b9bc05de9e579360db09",
+      "processed_sha256": "5a16636121d41c44bd120d748929e3af62f5289e573f6850060a676859cc5049"
+    },
+    {
+      "domain": "db",
+      "sample": "drone",
+      "input": "Results/CLAHE/segment_001/db_visualization/drone/data/input.mat",
+      "processed": "Results/CLAHE/segment_001/db_visualization/drone/data/processed.mat",
+      "input_sha256": "30d79441a80ee88685507cbbe9525af72ef83cb96abadd3aa0ad57c6d6df5833",
+      "processed_sha256": "26498c6cc8b3e9bb6d74bd18240be0fe724edc942808a8ef2f9f717a0e28bfbf"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "skimage": "0.26.0"
+  },
+  "masks": {
+    "signal_erosion_pixels": 2,
+    "background_guard_pixels": 5,
+    "ssim_window": 7,
+    "glcm_levels": 32,
+    "entropy_bins": 256
+  },
+  "references": [
+    "https://scikit-image.org/docs/stable/api/skimage.metrics.html#skimage.metrics.structural_similarity",
+    "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.graycoprops"
+  ]
+}

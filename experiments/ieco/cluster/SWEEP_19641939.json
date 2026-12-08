@@ -1,0 +1,120 @@
+{
+  "array_job_id": 19641939,
+  "protocol": "replicate",
+  "optimizer": "ieco",
+  "source_deployment": "code_clahe_fix_v1",
+  "cpus_per_task": 4,
+  "memory_per_task": "16G",
+  "time_limit_per_task": "24:00:00",
+  "max_concurrent_tasks": 2,
+  "calls_per_search": 240,
+  "total_new_optimizer_calls": 4080,
+  "personal_storage_limit_GB": 450,
+  "submission_storage_GB": 36.87,
+  "completed_pilot": "results/replicate_clahe_fix_v1_ieco_seed0",
+  "optional_channel_protocol_submitted": false,
+  "tasks": [
+    {
+      "task_id": 0,
+      "family": "gamma",
+      "seed": 0,
+      "output": "results/replicate_19641939_0_gamma_ieco_seed0"
+    },
+    {
+      "task_id": 1,
+      "family": "gamma",
+      "seed": 1,
+      "output": "results/replicate_19641939_1_gamma_ieco_seed1"
+    },
+    {
+      "task_id": 2,
+      "family": "gamma",
+      "seed": 2,
+      "output": "results/replicate_19641939_2_gamma_ieco_seed2"
+    },
+    {
+      "task_id": 6,
+      "family": "log",
+      "seed": 0,
+      "output": "results/replicate_19641939_6_log_ieco_seed0"
+    },
+    {
+      "task_id": 7,
+      "family": "log",
+      "seed": 1,
+      "output": "results/replicate_19641939_7_log_ieco_seed1"
+    },
+    {
+      "task_id": 8,
+      "family": "log",
+      "seed": 2,
+      "output": "results/replicate_19641939_8_log_ieco_seed2"
+    },
+    {
+      "task_id": 13,
+      "family": "clahe_linear",
+      "seed": 1,
+      "output": "results/replicate_19641939_13_clahe_linear_ieco_seed1"
+    },
+    {
+      "task_id": 14,
+      "family": "clahe_linear",
+      "seed": 2,
+      "output": "results/replicate_19641939_14_clahe_linear_ieco_seed2"
+    },
+    {
+      "task_id": 18,
+      "family": "clahe_db",
+      "seed": 0,
+      "output": "results/replicate_19641939_18_clahe_db_ieco_seed0"
+    },
+    {
+      "task_id": 19,
+      "family": "clahe_db",
+      "seed": 1,
+      "output": "results/replicate_19641939_19_clahe_db_ieco_seed1"
+    },
+    {
+      "task_id": 20,
+      "family": "clahe_db",
+      "seed": 2,
+      "output": "results/replicate_19641939_20_clahe_db_ieco_seed2"
+    },
+    {
+      "task_id": 24,
+      "family": "gaussian_linear",
+      "seed": 0,
+      "output": "results/replicate_19641939_24_gaussian_linear_ieco_seed0"
+    },
+    {
+      "task_id": 25,
+      "family": "gaussian_linear",
+      "seed": 1,
+      "output": "results/replicate_19641939_25_gaussian_linear_ieco_seed1"
+    },
+    {
+      "task_id": 26,
+      "family": "gaussian_linear",
+      "seed": 2,
+      "output": "results/replicate_19641939_26_gaussian_linear_ieco_seed2"
+    },
+    {
+      "task_id": 30,
+      "family": "gaussian_db",
+      "seed": 0,
+      "output": "results/replicate_19641939_30_gaussian_db_ieco_seed0"
+    },
+    {
+      "task_id": 31,
+      "family": "gaussian_db",
+      "seed": 1,
+      "output": "results/replicate_19641939_31_gaussian_db_ieco_seed1"
+    },
+    {
+      "task_id": 32,
+      "family": "gaussian_db",
+      "seed": 2,
+      "output": "results/replicate_19641939_32_gaussian_db_ieco_seed2"
+    }
+  ]
+}

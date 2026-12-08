@@ -1,0 +1,36 @@
+.DS_Store
+~$*
+__pycache__/
+*.py[cod]
+.venv/
+node_modules
+.env
+.env.*
+
+# Local data, environments, and generated experiment state
+/tmp/
+/Sample Data/
+*.mat
+*.npz
+*.npy
+*.fig
+/Results/IECO/*
+!/Results/IECO/full_sweep_report/
+/Results/IECO/full_sweep_report/source/
+/Results/CLAHE/segment_001/*
+!/Results/CLAHE/segment_001/statistics/
+/Results/CLAHE/drone_3000_02/
+/Results/Reference Spectrograms/
+/Results/Contour Pipeline/diagnostic_v1/*.png
+/Results/Neural Benchmark/input_examples/drone_1000_00_segment_001.png
+
+# Draft and duplicate presentation files and local reference copies
+/output/docx/
+/output/pptx/
+/output/pdf/*
+!/output/pdf/UAVSig_Image_Processing_Technical_Reference.pdf
+/outputs/
+/DIP_Project_Proposal_Mark_Sidorov.*
+/Image processing project update mark sidorov.pdf
+/Drone_RF_Signal_Detection_and_Fingerprinting_UAVSig_Dataset_and_Deep_Learning_Approach.pdf
+/s40537-025-01260-0.pdf

@@ -1,0 +1,13 @@
+{
+  "population": 12,
+  "iterations": 18,
+  "seed": 0,
+  "offsets": [[0, 7], [0, -7], [5, 0], [-5, 0]],
+  "guardrails_calibrated": false,
+  "guardrail_note": "Engineering defaults only; calibrate and freeze on development data before a real identity search.",
+  "guardrails": {
+    "shift_mae": 0.05,
+    "weak_loss_increase": 0.1,
+    "saturation_increase": 0.15
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "candidate_id": "ab70999733d41ebc81d565721263eb75711688000f48e338c8678e3bf084695f",
+  "candidate_parameters": {
+    "domain": "db",
+    "family": "median_otsu_closing_contour",
+    "median_size": 3,
+    "closing_size": 3,
+    "contour_level": 0.5
+  },
+  "index_sha256": "df267804a797511176c59cec864f25eb16a37c32276b38a668acdb17b3833d96",
+  "versions_sha256": "59bd667afd8b27af4898d45aa51842c90a4d7a4121e43892847c90f4db140d95",
+  "seconds": 2.638490058016032,
+  "records": [
+    {
+      "identity": "drone_4",
+      "capture": "drone_0001_01",
+      "window": 0,
+      "source_kind": "labeled",
+      "annotations": 2,
+      "threshold": 0.6901518106460571,
+      "otsu_foreground_fraction": 0.10898590087890625,
+      "closed_foreground_fraction": 0.1090545654296875,
+      "contour_count": 2,
+      "contour_pixels": 880,
+      "contour_fraction": 0.00335693359375
+    },
+    {
+      "identity": "drone_4",
+      "capture": "drone_0001_01",
+      "window": 97,
+      "source_kind": "empty",
+      "annotations": 0,
+      "threshold": 0.4457781910896301,
+      "otsu_foreground_fraction": 0.5476722717285156,
+      "closed_foreground_fraction": 0.7021064758300781,
+      "contour_count": 1745,
+      "contour_pixels": 53580,
+      "contour_fraction": 0.2043914794921875
+    },
+    {
+      "identity": "drone_3",
+      "capture": "drone_0010_00",
+      "window": 0,
+      "source_kind": "labeled",
+      "annotations": 1,
+      "threshold": 0.6907294392585754,
+      "otsu_foreground_fraction": 0.13872909545898438,
+      "closed_foreground_fraction": 0.13879776000976562,
+      "contour_count": 1,
+      "contour_pixels": 948,
+      "contour_fraction": 0.0036163330078125
+    },
+    {
+      "identity": "drone_3",
+      "capture": "drone_0010_00",
+      "window": 22,
+      "source_kind": "empty",
+      "annotations": 0,
+      "threshold": 0.4460800588130951,
+      "otsu_foreground_fraction": 0.5379066467285156,
+      "closed_foreground_fraction": 0.6912384033203125,
+      "contour_count": 1698,
+      "contour_pixels": 54542,
+      "contour_fraction": 0.20806121826171875
+    },
+    {
+      "identity": "drone_2",
+      "capture": "drone_0100_00",
+      "window": 0,
+      "source_kind": "labeled",
+      "annotations": 2,
+      "threshold": 0.6755185127258301,
+      "otsu_foreground_fraction": 0.07287216186523438,
+      "closed_foreground_fraction": 0.07291030883789062,
+      "contour_count": 2,
+      "contour_pixels": 687,
+      "contour_fraction": 0.002620697021484375
+    },
+    {
+      "identity": "drone_2",
+      "capture": "drone_0100_00",
+      "window": 169,
+      "source_kind": "empty",
+      "annotations": 0,
+      "threshold": 0.4476886987686157,
+      "otsu_foreground_fraction": 0.5233230590820312,
+      "closed_foreground_fraction": 0.6695442199707031,
+      "contour_count": 1644,
+      "contour_pixels": 56284,
+      "contour_fraction": 0.2147064208984375
+    },
+    {
+      "identity": "drone_1",
+      "capture": "drone_1000_00",
+      "window": 0,
+      "source_kind": "labeled",
+      "annotations": 2,
+      "threshold": 0.6785526275634766,
+      "otsu_foreground_fraction": 0.12314224243164062,
+      "closed_foreground_fraction": 0.12319183349609375,
+      "contour_count": 2,
+      "contour_pixels": 1051,
+      "contour_fraction": 0.004009246826171875
+    },
+    {
+      "identity": "drone_1",
+      "capture": "drone_1000_00",
+      "window": 119,
+      "source_kind": "empty",
+      "annotations": 0,
+      "threshold": 0.44523710012435913,
+      "otsu_foreground_fraction": 0.5520248413085938,
+      "closed_foreground_fraction": 0.7087936401367188,
+      "contour_count": 1854,
+      "contour_pixels": 53834,
+      "contour_fraction": 0.20536041259765625
+    }
+  ]
+}

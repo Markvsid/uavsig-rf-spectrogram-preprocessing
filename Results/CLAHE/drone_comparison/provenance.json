@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "capture": "A",
+      "domain": "linear",
+      "processed_path": "Results/CLAHE/segment_001/drone/data/processed.mat",
+      "sha256": "ebb205bf46b991e60d0048daa25f8e1ef2a33c9c44dd86607c93a084be7a49da"
+    },
+    {
+      "capture": "B",
+      "domain": "linear",
+      "processed_path": "Results/CLAHE/drone_3000_02/segment_001/drone/data/processed.mat",
+      "sha256": "980af67d622e9b10c4bb4396c3440d9ec03bf0b931294b4f2495d15e3d111a7a"
+    },
+    {
+      "capture": "A",
+      "domain": "db",
+      "processed_path": "Results/CLAHE/segment_001/db_visualization/drone/data/processed.mat",
+      "sha256": "26498c6cc8b3e9bb6d74bd18240be0fe724edc942808a8ef2f9f717a0e28bfbf"
+    },
+    {
+      "capture": "B",
+      "domain": "db",
+      "processed_path": "Results/CLAHE/drone_3000_02/segment_001/db_visualization/drone/data/processed.mat",
+      "sha256": "3b2ca2e04736e56e9973e0b7e71f420cb27965675162e8c1f23c0700836a3286"
+    }
+  ],
+  "patch_height": 64,
+  "patch_width": 96,
+  "time_resolution_us": 10.24,
+  "frequency_resolution_kHz": 97.65625,
+  "histogram_bins": 64,
+  "glcm_levels": 32,
+  "glcm_distances_pixels": 1,
+  "B_to_A_frequency_shift_bins": -102,
+  "notes": "Two bursts per capture. Central native-resolution equal-size crops; no image resizing or extra intensity normalization. Between distances average all four A-B burst pairs; within averages the A-A and B-B burst pairs. Jensen-Shannon DISTANCE (square root of divergence), base 2. Descriptive only; no identity classification."
+}

@@ -1,0 +1,58 @@
+{
+  "status": "Selected for downstream training; training not submitted",
+  "versions": [
+    {
+      "version": 1,
+      "name": "Unfiltered linear",
+      "parameters": {
+        "domain": "linear",
+        "family": "baseline"
+      },
+      "candidate_id": "fb5a7db184aab0ed5399ebe8045d2e1272d63af84ac8f48ab8fabd9aeb6aba20",
+      "development_proxy_accuracy": 0.3614764776275677
+    },
+    {
+      "version": 2,
+      "name": "Unfiltered db",
+      "parameters": {
+        "domain": "db",
+        "family": "baseline"
+      },
+      "candidate_id": "41f3677b2afe3a0fc90a242fb107803461dcea4712e5008cabb03edb2a0d6632",
+      "development_proxy_accuracy": 0.4362821664843254
+    },
+    {
+      "version": 3,
+      "name": "gaussian_db",
+      "parameters": {
+        "blend": 1.0,
+        "domain": "db",
+        "family": "gaussian_db",
+        "sigma_frequency": 0.4012214005450361,
+        "sigma_time": 1.0
+      },
+      "candidate_id": "f1bfef026cb0f02afd864446d92f74683dc5afbb141a7ddff0098489b7118ab9",
+      "ieco_seed": 2,
+      "development_proxy_accuracy": 0.5210428807241769,
+      "source_summary": "Results/IECO/full_sweep_report/source/replicate_19641939_32_gaussian_db_ieco_seed2/summary.json"
+    },
+    {
+      "version": 4,
+      "name": "clahe_linear",
+      "parameters": {
+        "bins": 1024,
+        "blend": 0.02545773269356607,
+        "clip": 0.00993769040852379,
+        "domain": "linear",
+        "family": "clahe_linear",
+        "frequency_tiles": 4,
+        "time_tiles": 16
+      },
+      "candidate_id": "ceaf5b8279277539f245dee020bf903c5a8a229c2031bd220f0089a601772457",
+      "ieco_seed": 1,
+      "development_proxy_accuracy": 0.3919351159954353,
+      "source_summary": "Results/IECO/full_sweep_report/source/replicate_19641939_13_clahe_linear_ieco_seed1/summary.json"
+    }
+  ],
+  "comparison": "Separate models with matched architecture, data splits, training budget, augmentations and training seeds; locked test used only after choices are frozen."
+}

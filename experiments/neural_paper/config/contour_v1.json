@@ -1,0 +1,18 @@
+{
+  "status": "Separate fifth detector input; implementation validation in progress",
+  "versions": [
+    {
+      "version": 5,
+      "name": "Median-Otsu-closing-contour dB",
+      "parameters": {
+        "domain": "db",
+        "family": "median_otsu_closing_contour",
+        "median_size": 3,
+        "closing_size": 3,
+        "contour_level": 0.5
+      },
+      "candidate_id": "ab70999733d41ebc81d565721263eb75711688000f48e338c8678e3bf084695f",
+      "comparison_reference_version": 2
+    }
+  ]
+}

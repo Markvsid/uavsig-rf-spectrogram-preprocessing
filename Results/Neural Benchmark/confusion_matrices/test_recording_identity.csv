@@ -1,0 +1,401 @@
+variant,preprocessing,seed,actual,predicted,count,row_percent
+1,Unfiltered linear power,all,Drone 1,Drone 1,6,50.0000
+1,Unfiltered linear power,all,Drone 1,Drone 2,1,8.3333
+1,Unfiltered linear power,all,Drone 1,Drone 3,5,41.6667
+1,Unfiltered linear power,all,Drone 1,Drone 4,0,0.0000
+1,Unfiltered linear power,all,Drone 1,Unknown,0,0.0000
+1,Unfiltered linear power,all,Drone 2,Drone 1,6,50.0000
+1,Unfiltered linear power,all,Drone 2,Drone 2,0,0.0000
+1,Unfiltered linear power,all,Drone 2,Drone 3,6,50.0000
+1,Unfiltered linear power,all,Drone 2,Drone 4,0,0.0000
+1,Unfiltered linear power,all,Drone 2,Unknown,0,0.0000
+1,Unfiltered linear power,all,Drone 3,Drone 1,6,50.0000
+1,Unfiltered linear power,all,Drone 3,Drone 2,1,8.3333
+1,Unfiltered linear power,all,Drone 3,Drone 3,5,41.6667
+1,Unfiltered linear power,all,Drone 3,Drone 4,0,0.0000
+1,Unfiltered linear power,all,Drone 3,Unknown,0,0.0000
+1,Unfiltered linear power,all,Drone 4,Drone 1,5,41.6667
+1,Unfiltered linear power,all,Drone 4,Drone 2,0,0.0000
+1,Unfiltered linear power,all,Drone 4,Drone 3,7,58.3333
+1,Unfiltered linear power,all,Drone 4,Drone 4,0,0.0000
+1,Unfiltered linear power,all,Drone 4,Unknown,0,0.0000
+2,Unfiltered dB,all,Drone 1,Drone 1,0,0.0000
+2,Unfiltered dB,all,Drone 1,Drone 2,1,8.3333
+2,Unfiltered dB,all,Drone 1,Drone 3,4,33.3333
+2,Unfiltered dB,all,Drone 1,Drone 4,7,58.3333
+2,Unfiltered dB,all,Drone 1,Unknown,0,0.0000
+2,Unfiltered dB,all,Drone 2,Drone 1,1,8.3333
+2,Unfiltered dB,all,Drone 2,Drone 2,2,16.6667
+2,Unfiltered dB,all,Drone 2,Drone 3,4,33.3333
+2,Unfiltered dB,all,Drone 2,Drone 4,5,41.6667
+2,Unfiltered dB,all,Drone 2,Unknown,0,0.0000
+2,Unfiltered dB,all,Drone 3,Drone 1,0,0.0000
+2,Unfiltered dB,all,Drone 3,Drone 2,1,8.3333
+2,Unfiltered dB,all,Drone 3,Drone 3,4,33.3333
+2,Unfiltered dB,all,Drone 3,Drone 4,7,58.3333
+2,Unfiltered dB,all,Drone 3,Unknown,0,0.0000
+2,Unfiltered dB,all,Drone 4,Drone 1,0,0.0000
+2,Unfiltered dB,all,Drone 4,Drone 2,0,0.0000
+2,Unfiltered dB,all,Drone 4,Drone 3,4,33.3333
+2,Unfiltered dB,all,Drone 4,Drone 4,8,66.6667
+2,Unfiltered dB,all,Drone 4,Unknown,0,0.0000
+3,Gaussian-filtered dB,all,Drone 1,Drone 1,0,0.0000
+3,Gaussian-filtered dB,all,Drone 1,Drone 2,2,16.6667
+3,Gaussian-filtered dB,all,Drone 1,Drone 3,7,58.3333
+3,Gaussian-filtered dB,all,Drone 1,Drone 4,3,25.0000
+3,Gaussian-filtered dB,all,Drone 1,Unknown,0,0.0000
+3,Gaussian-filtered dB,all,Drone 2,Drone 1,0,0.0000
+3,Gaussian-filtered dB,all,Drone 2,Drone 2,2,16.6667
+3,Gaussian-filtered dB,all,Drone 2,Drone 3,7,58.3333
+3,Gaussian-filtered dB,all,Drone 2,Drone 4,3,25.0000
+3,Gaussian-filtered dB,all,Drone 2,Unknown,0,0.0000
+3,Gaussian-filtered dB,all,Drone 3,Drone 1,1,8.3333
+3,Gaussian-filtered dB,all,Drone 3,Drone 2,0,0.0000
+3,Gaussian-filtered dB,all,Drone 3,Drone 3,6,50.0000
+3,Gaussian-filtered dB,all,Drone 3,Drone 4,5,41.6667
+3,Gaussian-filtered dB,all,Drone 3,Unknown,0,0.0000
+3,Gaussian-filtered dB,all,Drone 4,Drone 1,0,0.0000
+3,Gaussian-filtered dB,all,Drone 4,Drone 2,1,8.3333
+3,Gaussian-filtered dB,all,Drone 4,Drone 3,6,50.0000
+3,Gaussian-filtered dB,all,Drone 4,Drone 4,5,41.6667
+3,Gaussian-filtered dB,all,Drone 4,Unknown,0,0.0000
+4,CLAHE on linear power,all,Drone 1,Drone 1,2,16.6667
+4,CLAHE on linear power,all,Drone 1,Drone 2,2,16.6667
+4,CLAHE on linear power,all,Drone 1,Drone 3,8,66.6667
+4,CLAHE on linear power,all,Drone 1,Drone 4,0,0.0000
+4,CLAHE on linear power,all,Drone 1,Unknown,0,0.0000
+4,CLAHE on linear power,all,Drone 2,Drone 1,3,25.0000
+4,CLAHE on linear power,all,Drone 2,Drone 2,3,25.0000
+4,CLAHE on linear power,all,Drone 2,Drone 3,6,50.0000
+4,CLAHE on linear power,all,Drone 2,Drone 4,0,0.0000
+4,CLAHE on linear power,all,Drone 2,Unknown,0,0.0000
+4,CLAHE on linear power,all,Drone 3,Drone 1,3,25.0000
+4,CLAHE on linear power,all,Drone 3,Drone 2,0,0.0000
+4,CLAHE on linear power,all,Drone 3,Drone 3,9,75.0000
+4,CLAHE on linear power,all,Drone 3,Drone 4,0,0.0000
+4,CLAHE on linear power,all,Drone 3,Unknown,0,0.0000
+4,CLAHE on linear power,all,Drone 4,Drone 1,1,8.3333
+4,CLAHE on linear power,all,Drone 4,Drone 2,2,16.6667
+4,CLAHE on linear power,all,Drone 4,Drone 3,9,75.0000
+4,CLAHE on linear power,all,Drone 4,Drone 4,0,0.0000
+4,CLAHE on linear power,all,Drone 4,Unknown,0,0.0000
+5,Contour pipeline,all,Drone 1,Drone 1,0,0.0000
+5,Contour pipeline,all,Drone 1,Drone 2,0,0.0000
+5,Contour pipeline,all,Drone 1,Drone 3,6,50.0000
+5,Contour pipeline,all,Drone 1,Drone 4,6,50.0000
+5,Contour pipeline,all,Drone 1,Unknown,0,0.0000
+5,Contour pipeline,all,Drone 2,Drone 1,1,8.3333
+5,Contour pipeline,all,Drone 2,Drone 2,0,0.0000
+5,Contour pipeline,all,Drone 2,Drone 3,6,50.0000
+5,Contour pipeline,all,Drone 2,Drone 4,5,41.6667
+5,Contour pipeline,all,Drone 2,Unknown,0,0.0000
+5,Contour pipeline,all,Drone 3,Drone 1,1,8.3333
+5,Contour pipeline,all,Drone 3,Drone 2,0,0.0000
+5,Contour pipeline,all,Drone 3,Drone 3,6,50.0000
+5,Contour pipeline,all,Drone 3,Drone 4,5,41.6667
+5,Contour pipeline,all,Drone 3,Unknown,0,0.0000
+5,Contour pipeline,all,Drone 4,Drone 1,1,8.3333
+5,Contour pipeline,all,Drone 4,Drone 2,0,0.0000
+5,Contour pipeline,all,Drone 4,Drone 3,6,50.0000
+5,Contour pipeline,all,Drone 4,Drone 4,5,41.6667
+5,Contour pipeline,all,Drone 4,Unknown,0,0.0000
+1,Unfiltered linear power,11,Drone 1,Drone 1,2,50.0000
+1,Unfiltered linear power,11,Drone 1,Drone 2,1,25.0000
+1,Unfiltered linear power,11,Drone 1,Drone 3,1,25.0000
+1,Unfiltered linear power,11,Drone 1,Drone 4,0,0.0000
+1,Unfiltered linear power,11,Drone 1,Unknown,0,0.0000
+1,Unfiltered linear power,11,Drone 2,Drone 1,3,75.0000
+1,Unfiltered linear power,11,Drone 2,Drone 2,0,0.0000
+1,Unfiltered linear power,11,Drone 2,Drone 3,1,25.0000
+1,Unfiltered linear power,11,Drone 2,Drone 4,0,0.0000
+1,Unfiltered linear power,11,Drone 2,Unknown,0,0.0000
+1,Unfiltered linear power,11,Drone 3,Drone 1,3,75.0000
+1,Unfiltered linear power,11,Drone 3,Drone 2,1,25.0000
+1,Unfiltered linear power,11,Drone 3,Drone 3,0,0.0000
+1,Unfiltered linear power,11,Drone 3,Drone 4,0,0.0000
+1,Unfiltered linear power,11,Drone 3,Unknown,0,0.0000
+1,Unfiltered linear power,11,Drone 4,Drone 1,3,75.0000
+1,Unfiltered linear power,11,Drone 4,Drone 2,0,0.0000
+1,Unfiltered linear power,11,Drone 4,Drone 3,1,25.0000
+1,Unfiltered linear power,11,Drone 4,Drone 4,0,0.0000
+1,Unfiltered linear power,11,Drone 4,Unknown,0,0.0000
+1,Unfiltered linear power,23,Drone 1,Drone 1,2,50.0000
+1,Unfiltered linear power,23,Drone 1,Drone 2,0,0.0000
+1,Unfiltered linear power,23,Drone 1,Drone 3,2,50.0000
+1,Unfiltered linear power,23,Drone 1,Drone 4,0,0.0000
+1,Unfiltered linear power,23,Drone 1,Unknown,0,0.0000
+1,Unfiltered linear power,23,Drone 2,Drone 1,2,50.0000
+1,Unfiltered linear power,23,Drone 2,Drone 2,0,0.0000
+1,Unfiltered linear power,23,Drone 2,Drone 3,2,50.0000
+1,Unfiltered linear power,23,Drone 2,Drone 4,0,0.0000
+1,Unfiltered linear power,23,Drone 2,Unknown,0,0.0000
+1,Unfiltered linear power,23,Drone 3,Drone 1,2,50.0000
+1,Unfiltered linear power,23,Drone 3,Drone 2,0,0.0000
+1,Unfiltered linear power,23,Drone 3,Drone 3,2,50.0000
+1,Unfiltered linear power,23,Drone 3,Drone 4,0,0.0000
+1,Unfiltered linear power,23,Drone 3,Unknown,0,0.0000
+1,Unfiltered linear power,23,Drone 4,Drone 1,2,50.0000
+1,Unfiltered linear power,23,Drone 4,Drone 2,0,0.0000
+1,Unfiltered linear power,23,Drone 4,Drone 3,2,50.0000
+1,Unfiltered linear power,23,Drone 4,Drone 4,0,0.0000
+1,Unfiltered linear power,23,Drone 4,Unknown,0,0.0000
+1,Unfiltered linear power,37,Drone 1,Drone 1,2,50.0000
+1,Unfiltered linear power,37,Drone 1,Drone 2,0,0.0000
+1,Unfiltered linear power,37,Drone 1,Drone 3,2,50.0000
+1,Unfiltered linear power,37,Drone 1,Drone 4,0,0.0000
+1,Unfiltered linear power,37,Drone 1,Unknown,0,0.0000
+1,Unfiltered linear power,37,Drone 2,Drone 1,1,25.0000
+1,Unfiltered linear power,37,Drone 2,Drone 2,0,0.0000
+1,Unfiltered linear power,37,Drone 2,Drone 3,3,75.0000
+1,Unfiltered linear power,37,Drone 2,Drone 4,0,0.0000
+1,Unfiltered linear power,37,Drone 2,Unknown,0,0.0000
+1,Unfiltered linear power,37,Drone 3,Drone 1,1,25.0000
+1,Unfiltered linear power,37,Drone 3,Drone 2,0,0.0000
+1,Unfiltered linear power,37,Drone 3,Drone 3,3,75.0000
+1,Unfiltered linear power,37,Drone 3,Drone 4,0,0.0000
+1,Unfiltered linear power,37,Drone 3,Unknown,0,0.0000
+1,Unfiltered linear power,37,Drone 4,Drone 1,0,0.0000
+1,Unfiltered linear power,37,Drone 4,Drone 2,0,0.0000
+1,Unfiltered linear power,37,Drone 4,Drone 3,4,100.0000
+1,Unfiltered linear power,37,Drone 4,Drone 4,0,0.0000
+1,Unfiltered linear power,37,Drone 4,Unknown,0,0.0000
+2,Unfiltered dB,11,Drone 1,Drone 1,0,0.0000
+2,Unfiltered dB,11,Drone 1,Drone 2,0,0.0000
+2,Unfiltered dB,11,Drone 1,Drone 3,0,0.0000
+2,Unfiltered dB,11,Drone 1,Drone 4,4,100.0000
+2,Unfiltered dB,11,Drone 1,Unknown,0,0.0000
+2,Unfiltered dB,11,Drone 2,Drone 1,1,25.0000
+2,Unfiltered dB,11,Drone 2,Drone 2,0,0.0000
+2,Unfiltered dB,11,Drone 2,Drone 3,0,0.0000
+2,Unfiltered dB,11,Drone 2,Drone 4,3,75.0000
+2,Unfiltered dB,11,Drone 2,Unknown,0,0.0000
+2,Unfiltered dB,11,Drone 3,Drone 1,0,0.0000
+2,Unfiltered dB,11,Drone 3,Drone 2,0,0.0000
+2,Unfiltered dB,11,Drone 3,Drone 3,0,0.0000
+2,Unfiltered dB,11,Drone 3,Drone 4,4,100.0000
+2,Unfiltered dB,11,Drone 3,Unknown,0,0.0000
+2,Unfiltered dB,11,Drone 4,Drone 1,0,0.0000
+2,Unfiltered dB,11,Drone 4,Drone 2,0,0.0000
+2,Unfiltered dB,11,Drone 4,Drone 3,0,0.0000
+2,Unfiltered dB,11,Drone 4,Drone 4,4,100.0000
+2,Unfiltered dB,11,Drone 4,Unknown,0,0.0000
+2,Unfiltered dB,23,Drone 1,Drone 1,0,0.0000
+2,Unfiltered dB,23,Drone 1,Drone 2,1,25.0000
+2,Unfiltered dB,23,Drone 1,Drone 3,0,0.0000
+2,Unfiltered dB,23,Drone 1,Drone 4,3,75.0000
+2,Unfiltered dB,23,Drone 1,Unknown,0,0.0000
+2,Unfiltered dB,23,Drone 2,Drone 1,0,0.0000
+2,Unfiltered dB,23,Drone 2,Drone 2,2,50.0000
+2,Unfiltered dB,23,Drone 2,Drone 3,0,0.0000
+2,Unfiltered dB,23,Drone 2,Drone 4,2,50.0000
+2,Unfiltered dB,23,Drone 2,Unknown,0,0.0000
+2,Unfiltered dB,23,Drone 3,Drone 1,0,0.0000
+2,Unfiltered dB,23,Drone 3,Drone 2,1,25.0000
+2,Unfiltered dB,23,Drone 3,Drone 3,0,0.0000
+2,Unfiltered dB,23,Drone 3,Drone 4,3,75.0000
+2,Unfiltered dB,23,Drone 3,Unknown,0,0.0000
+2,Unfiltered dB,23,Drone 4,Drone 1,0,0.0000
+2,Unfiltered dB,23,Drone 4,Drone 2,0,0.0000
+2,Unfiltered dB,23,Drone 4,Drone 3,0,0.0000
+2,Unfiltered dB,23,Drone 4,Drone 4,4,100.0000
+2,Unfiltered dB,23,Drone 4,Unknown,0,0.0000
+2,Unfiltered dB,37,Drone 1,Drone 1,0,0.0000
+2,Unfiltered dB,37,Drone 1,Drone 2,0,0.0000
+2,Unfiltered dB,37,Drone 1,Drone 3,4,100.0000
+2,Unfiltered dB,37,Drone 1,Drone 4,0,0.0000
+2,Unfiltered dB,37,Drone 1,Unknown,0,0.0000
+2,Unfiltered dB,37,Drone 2,Drone 1,0,0.0000
+2,Unfiltered dB,37,Drone 2,Drone 2,0,0.0000
+2,Unfiltered dB,37,Drone 2,Drone 3,4,100.0000
+2,Unfiltered dB,37,Drone 2,Drone 4,0,0.0000
+2,Unfiltered dB,37,Drone 2,Unknown,0,0.0000
+2,Unfiltered dB,37,Drone 3,Drone 1,0,0.0000
+2,Unfiltered dB,37,Drone 3,Drone 2,0,0.0000
+2,Unfiltered dB,37,Drone 3,Drone 3,4,100.0000
+2,Unfiltered dB,37,Drone 3,Drone 4,0,0.0000
+2,Unfiltered dB,37,Drone 3,Unknown,0,0.0000
+2,Unfiltered dB,37,Drone 4,Drone 1,0,0.0000
+2,Unfiltered dB,37,Drone 4,Drone 2,0,0.0000
+2,Unfiltered dB,37,Drone 4,Drone 3,4,100.0000
+2,Unfiltered dB,37,Drone 4,Drone 4,0,0.0000
+2,Unfiltered dB,37,Drone 4,Unknown,0,0.0000
+3,Gaussian-filtered dB,11,Drone 1,Drone 1,0,0.0000
+3,Gaussian-filtered dB,11,Drone 1,Drone 2,0,0.0000
+3,Gaussian-filtered dB,11,Drone 1,Drone 3,1,25.0000
+3,Gaussian-filtered dB,11,Drone 1,Drone 4,3,75.0000
+3,Gaussian-filtered dB,11,Drone 1,Unknown,0,0.0000
+3,Gaussian-filtered dB,11,Drone 2,Drone 1,0,0.0000
+3,Gaussian-filtered dB,11,Drone 2,Drone 2,0,0.0000
+3,Gaussian-filtered dB,11,Drone 2,Drone 3,2,50.0000
+3,Gaussian-filtered dB,11,Drone 2,Drone 4,2,50.0000
+3,Gaussian-filtered dB,11,Drone 2,Unknown,0,0.0000
+3,Gaussian-filtered dB,11,Drone 3,Drone 1,1,25.0000
+3,Gaussian-filtered dB,11,Drone 3,Drone 2,0,0.0000
+3,Gaussian-filtered dB,11,Drone 3,Drone 3,0,0.0000
+3,Gaussian-filtered dB,11,Drone 3,Drone 4,3,75.0000
+3,Gaussian-filtered dB,11,Drone 3,Unknown,0,0.0000
+3,Gaussian-filtered dB,11,Drone 4,Drone 1,0,0.0000
+3,Gaussian-filtered dB,11,Drone 4,Drone 2,1,25.0000
+3,Gaussian-filtered dB,11,Drone 4,Drone 3,0,0.0000
+3,Gaussian-filtered dB,11,Drone 4,Drone 4,3,75.0000
+3,Gaussian-filtered dB,11,Drone 4,Unknown,0,0.0000
+3,Gaussian-filtered dB,23,Drone 1,Drone 1,0,0.0000
+3,Gaussian-filtered dB,23,Drone 1,Drone 2,2,50.0000
+3,Gaussian-filtered dB,23,Drone 1,Drone 3,2,50.0000
+3,Gaussian-filtered dB,23,Drone 1,Drone 4,0,0.0000
+3,Gaussian-filtered dB,23,Drone 1,Unknown,0,0.0000
+3,Gaussian-filtered dB,23,Drone 2,Drone 1,0,0.0000
+3,Gaussian-filtered dB,23,Drone 2,Drone 2,2,50.0000
+3,Gaussian-filtered dB,23,Drone 2,Drone 3,1,25.0000
+3,Gaussian-filtered dB,23,Drone 2,Drone 4,1,25.0000
+3,Gaussian-filtered dB,23,Drone 2,Unknown,0,0.0000
+3,Gaussian-filtered dB,23,Drone 3,Drone 1,0,0.0000
+3,Gaussian-filtered dB,23,Drone 3,Drone 2,0,0.0000
+3,Gaussian-filtered dB,23,Drone 3,Drone 3,2,50.0000
+3,Gaussian-filtered dB,23,Drone 3,Drone 4,2,50.0000
+3,Gaussian-filtered dB,23,Drone 3,Unknown,0,0.0000
+3,Gaussian-filtered dB,23,Drone 4,Drone 1,0,0.0000
+3,Gaussian-filtered dB,23,Drone 4,Drone 2,0,0.0000
+3,Gaussian-filtered dB,23,Drone 4,Drone 3,2,50.0000
+3,Gaussian-filtered dB,23,Drone 4,Drone 4,2,50.0000
+3,Gaussian-filtered dB,23,Drone 4,Unknown,0,0.0000
+3,Gaussian-filtered dB,37,Drone 1,Drone 1,0,0.0000
+3,Gaussian-filtered dB,37,Drone 1,Drone 2,0,0.0000
+3,Gaussian-filtered dB,37,Drone 1,Drone 3,4,100.0000
+3,Gaussian-filtered dB,37,Drone 1,Drone 4,0,0.0000
+3,Gaussian-filtered dB,37,Drone 1,Unknown,0,0.0000
+3,Gaussian-filtered dB,37,Drone 2,Drone 1,0,0.0000
+3,Gaussian-filtered dB,37,Drone 2,Drone 2,0,0.0000
+3,Gaussian-filtered dB,37,Drone 2,Drone 3,4,100.0000
+3,Gaussian-filtered dB,37,Drone 2,Drone 4,0,0.0000
+3,Gaussian-filtered dB,37,Drone 2,Unknown,0,0.0000
+3,Gaussian-filtered dB,37,Drone 3,Drone 1,0,0.0000
+3,Gaussian-filtered dB,37,Drone 3,Drone 2,0,0.0000
+3,Gaussian-filtered dB,37,Drone 3,Drone 3,4,100.0000
+3,Gaussian-filtered dB,37,Drone 3,Drone 4,0,0.0000
+3,Gaussian-filtered dB,37,Drone 3,Unknown,0,0.0000
+3,Gaussian-filtered dB,37,Drone 4,Drone 1,0,0.0000
+3,Gaussian-filtered dB,37,Drone 4,Drone 2,0,0.0000
+3,Gaussian-filtered dB,37,Drone 4,Drone 3,4,100.0000
+3,Gaussian-filtered dB,37,Drone 4,Drone 4,0,0.0000
+3,Gaussian-filtered dB,37,Drone 4,Unknown,0,0.0000
+4,CLAHE on linear power,11,Drone 1,Drone 1,2,50.0000
+4,CLAHE on linear power,11,Drone 1,Drone 2,0,0.0000
+4,CLAHE on linear power,11,Drone 1,Drone 3,2,50.0000
+4,CLAHE on linear power,11,Drone 1,Drone 4,0,0.0000
+4,CLAHE on linear power,11,Drone 1,Unknown,0,0.0000
+4,CLAHE on linear power,11,Drone 2,Drone 1,3,75.0000
+4,CLAHE on linear power,11,Drone 2,Drone 2,0,0.0000
+4,CLAHE on linear power,11,Drone 2,Drone 3,1,25.0000
+4,CLAHE on linear power,11,Drone 2,Drone 4,0,0.0000
+4,CLAHE on linear power,11,Drone 2,Unknown,0,0.0000
+4,CLAHE on linear power,11,Drone 3,Drone 1,3,75.0000
+4,CLAHE on linear power,11,Drone 3,Drone 2,0,0.0000
+4,CLAHE on linear power,11,Drone 3,Drone 3,1,25.0000
+4,CLAHE on linear power,11,Drone 3,Drone 4,0,0.0000
+4,CLAHE on linear power,11,Drone 3,Unknown,0,0.0000
+4,CLAHE on linear power,11,Drone 4,Drone 1,1,25.0000
+4,CLAHE on linear power,11,Drone 4,Drone 2,1,25.0000
+4,CLAHE on linear power,11,Drone 4,Drone 3,2,50.0000
+4,CLAHE on linear power,11,Drone 4,Drone 4,0,0.0000
+4,CLAHE on linear power,11,Drone 4,Unknown,0,0.0000
+4,CLAHE on linear power,23,Drone 1,Drone 1,0,0.0000
+4,CLAHE on linear power,23,Drone 1,Drone 2,2,50.0000
+4,CLAHE on linear power,23,Drone 1,Drone 3,2,50.0000
+4,CLAHE on linear power,23,Drone 1,Drone 4,0,0.0000
+4,CLAHE on linear power,23,Drone 1,Unknown,0,0.0000
+4,CLAHE on linear power,23,Drone 2,Drone 1,0,0.0000
+4,CLAHE on linear power,23,Drone 2,Drone 2,3,75.0000
+4,CLAHE on linear power,23,Drone 2,Drone 3,1,25.0000
+4,CLAHE on linear power,23,Drone 2,Drone 4,0,0.0000
+4,CLAHE on linear power,23,Drone 2,Unknown,0,0.0000
+4,CLAHE on linear power,23,Drone 3,Drone 1,0,0.0000
+4,CLAHE on linear power,23,Drone 3,Drone 2,0,0.0000
+4,CLAHE on linear power,23,Drone 3,Drone 3,4,100.0000
+4,CLAHE on linear power,23,Drone 3,Drone 4,0,0.0000
+4,CLAHE on linear power,23,Drone 3,Unknown,0,0.0000
+4,CLAHE on linear power,23,Drone 4,Drone 1,0,0.0000
+4,CLAHE on linear power,23,Drone 4,Drone 2,1,25.0000
+4,CLAHE on linear power,23,Drone 4,Drone 3,3,75.0000
+4,CLAHE on linear power,23,Drone 4,Drone 4,0,0.0000
+4,CLAHE on linear power,23,Drone 4,Unknown,0,0.0000
+4,CLAHE on linear power,37,Drone 1,Drone 1,0,0.0000
+4,CLAHE on linear power,37,Drone 1,Drone 2,0,0.0000
+4,CLAHE on linear power,37,Drone 1,Drone 3,4,100.0000
+4,CLAHE on linear power,37,Drone 1,Drone 4,0,0.0000
+4,CLAHE on linear power,37,Drone 1,Unknown,0,0.0000
+4,CLAHE on linear power,37,Drone 2,Drone 1,0,0.0000
+4,CLAHE on linear power,37,Drone 2,Drone 2,0,0.0000
+4,CLAHE on linear power,37,Drone 2,Drone 3,4,100.0000
+4,CLAHE on linear power,37,Drone 2,Drone 4,0,0.0000
+4,CLAHE on linear power,37,Drone 2,Unknown,0,0.0000
+4,CLAHE on linear power,37,Drone 3,Drone 1,0,0.0000
+4,CLAHE on linear power,37,Drone 3,Drone 2,0,0.0000
+4,CLAHE on linear power,37,Drone 3,Drone 3,4,100.0000
+4,CLAHE on linear power,37,Drone 3,Drone 4,0,0.0000
+4,CLAHE on linear power,37,Drone 3,Unknown,0,0.0000
+4,CLAHE on linear power,37,Drone 4,Drone 1,0,0.0000
+4,CLAHE on linear power,37,Drone 4,Drone 2,0,0.0000
+4,CLAHE on linear power,37,Drone 4,Drone 3,4,100.0000
+4,CLAHE on linear power,37,Drone 4,Drone 4,0,0.0000
+4,CLAHE on linear power,37,Drone 4,Unknown,0,0.0000
+5,Contour pipeline,11,Drone 1,Drone 1,0,0.0000
+5,Contour pipeline,11,Drone 1,Drone 2,0,0.0000
+5,Contour pipeline,11,Drone 1,Drone 3,2,50.0000
+5,Contour pipeline,11,Drone 1,Drone 4,2,50.0000
+5,Contour pipeline,11,Drone 1,Unknown,0,0.0000
+5,Contour pipeline,11,Drone 2,Drone 1,1,25.0000
+5,Contour pipeline,11,Drone 2,Drone 2,0,0.0000
+5,Contour pipeline,11,Drone 2,Drone 3,2,50.0000
+5,Contour pipeline,11,Drone 2,Drone 4,1,25.0000
+5,Contour pipeline,11,Drone 2,Unknown,0,0.0000
+5,Contour pipeline,11,Drone 3,Drone 1,1,25.0000
+5,Contour pipeline,11,Drone 3,Drone 2,0,0.0000
+5,Contour pipeline,11,Drone 3,Drone 3,2,50.0000
+5,Contour pipeline,11,Drone 3,Drone 4,1,25.0000
+5,Contour pipeline,11,Drone 3,Unknown,0,0.0000
+5,Contour pipeline,11,Drone 4,Drone 1,1,25.0000
+5,Contour pipeline,11,Drone 4,Drone 2,0,0.0000
+5,Contour pipeline,11,Drone 4,Drone 3,2,50.0000
+5,Contour pipeline,11,Drone 4,Drone 4,1,25.0000
+5,Contour pipeline,11,Drone 4,Unknown,0,0.0000
+5,Contour pipeline,23,Drone 1,Drone 1,0,0.0000
+5,Contour pipeline,23,Drone 1,Drone 2,0,0.0000
+5,Contour pipeline,23,Drone 1,Drone 3,0,0.0000
+5,Contour pipeline,23,Drone 1,Drone 4,4,100.0000
+5,Contour pipeline,23,Drone 1,Unknown,0,0.0000
+5,Contour pipeline,23,Drone 2,Drone 1,0,0.0000
+5,Contour pipeline,23,Drone 2,Drone 2,0,0.0000
+5,Contour pipeline,23,Drone 2,Drone 3,0,0.0000
+5,Contour pipeline,23,Drone 2,Drone 4,4,100.0000
+5,Contour pipeline,23,Drone 2,Unknown,0,0.0000
+5,Contour pipeline,23,Drone 3,Drone 1,0,0.0000
+5,Contour pipeline,23,Drone 3,Drone 2,0,0.0000
+5,Contour pipeline,23,Drone 3,Drone 3,0,0.0000
+5,Contour pipeline,23,Drone 3,Drone 4,4,100.0000
+5,Contour pipeline,23,Drone 3,Unknown,0,0.0000
+5,Contour pipeline,23,Drone 4,Drone 1,0,0.0000
+5,Contour pipeline,23,Drone 4,Drone 2,0,0.0000
+5,Contour pipeline,23,Drone 4,Drone 3,0,0.0000
+5,Contour pipeline,23,Drone 4,Drone 4,4,100.0000
+5,Contour pipeline,23,Drone 4,Unknown,0,0.0000
+5,Contour pipeline,37,Drone 1,Drone 1,0,0.0000
+5,Contour pipeline,37,Drone 1,Drone 2,0,0.0000
+5,Contour pipeline,37,Drone 1,Drone 3,4,100.0000
+5,Contour pipeline,37,Drone 1,Drone 4,0,0.0000
+5,Contour pipeline,37,Drone 1,Unknown,0,0.0000
+5,Contour pipeline,37,Drone 2,Drone 1,0,0.0000
+5,Contour pipeline,37,Drone 2,Drone 2,0,0.0000
+5,Contour pipeline,37,Drone 2,Drone 3,4,100.0000
+5,Contour pipeline,37,Drone 2,Drone 4,0,0.0000
+5,Contour pipeline,37,Drone 2,Unknown,0,0.0000
+5,Contour pipeline,37,Drone 3,Drone 1,0,0.0000
+5,Contour pipeline,37,Drone 3,Drone 2,0,0.0000
+5,Contour pipeline,37,Drone 3,Drone 3,4,100.0000
+5,Contour pipeline,37,Drone 3,Drone 4,0,0.0000
+5,Contour pipeline,37,Drone 3,Unknown,0,0.0000
+5,Contour pipeline,37,Drone 4,Drone 1,0,0.0000
+5,Contour pipeline,37,Drone 4,Drone 2,0,0.0000
+5,Contour pipeline,37,Drone 4,Drone 3,4,100.0000
+5,Contour pipeline,37,Drone 4,Drone 4,0,0.0000
+5,Contour pipeline,37,Drone 4,Unknown,0,0.0000

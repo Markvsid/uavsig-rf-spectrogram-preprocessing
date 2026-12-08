@@ -1,0 +1,254 @@
+[
+  {
+    "family": "gamma",
+    "seed": 0,
+    "accuracy": 0.3726394728234129,
+    "parameters": {
+      "domain": "linear",
+      "family": "gamma",
+      "gamma": 1.237152633034443
+    },
+    "candidate_id": "a51b38870158bebc1c4f10619114345eda3aadab31cf86c55fdc6686dd3a7567",
+    "summary": "source/replicate_19641939_0_gamma_ieco_seed0/summary.json"
+  },
+  {
+    "family": "clahe_linear",
+    "seed": 1,
+    "accuracy": 0.3919351159954353,
+    "parameters": {
+      "bins": 1024,
+      "blend": 0.02545773269356607,
+      "clip": 0.00993769040852379,
+      "domain": "linear",
+      "family": "clahe_linear",
+      "frequency_tiles": 4,
+      "time_tiles": 16
+    },
+    "candidate_id": "ceaf5b8279277539f245dee020bf903c5a8a229c2031bd220f0089a601772457",
+    "summary": "source/replicate_19641939_13_clahe_linear_ieco_seed1/summary.json"
+  },
+  {
+    "family": "clahe_linear",
+    "seed": 2,
+    "accuracy": 0.37061556622788155,
+    "parameters": {
+      "bins": 256,
+      "blend": 0.1564866459384836,
+      "clip": 0.0013570064073873379,
+      "domain": "linear",
+      "family": "clahe_linear",
+      "frequency_tiles": 4,
+      "time_tiles": 8
+    },
+    "candidate_id": "0c1b7ae4d12fb4743c1b0ad534b84534dd11a926b4a7a1c86bff561f6c0544e7",
+    "summary": "source/replicate_19641939_14_clahe_linear_ieco_seed2/summary.json"
+  },
+  {
+    "family": "clahe_db",
+    "seed": 0,
+    "accuracy": 0.45849098511105213,
+    "parameters": {
+      "bins": 2048,
+      "blend": 0.07609887373268978,
+      "clip": 0.001,
+      "domain": "db",
+      "family": "clahe_db",
+      "frequency_tiles": 16,
+      "time_tiles": 16
+    },
+    "candidate_id": "6f849ccb0caf4d95d1d5e6b3d74cc5228365125b8a6156645d65ba3b5a77cdd4",
+    "summary": "source/replicate_19641939_18_clahe_db_ieco_seed0/summary.json"
+  },
+  {
+    "family": "clahe_db",
+    "seed": 1,
+    "accuracy": 0.4370808480259075,
+    "parameters": {
+      "bins": 256,
+      "blend": 0.00014003891199133417,
+      "clip": 0.0027710792022819846,
+      "domain": "db",
+      "family": "clahe_db",
+      "frequency_tiles": 4,
+      "time_tiles": 8
+    },
+    "candidate_id": "859a6559335e62ef1a4a0f4999f10737e8d7f7df122d43696b68e8574516dd49",
+    "summary": "source/replicate_19641939_19_clahe_db_ieco_seed1/summary.json"
+  },
+  {
+    "family": "gamma",
+    "seed": 1,
+    "accuracy": 0.37457176230789474,
+    "parameters": {
+      "domain": "linear",
+      "family": "gamma",
+      "gamma": 0.869313959745879
+    },
+    "candidate_id": "f2058224123974232ad9587c1c42a6d68639704358ff9fa096bef85c69c29c7c",
+    "summary": "source/replicate_19641939_1_gamma_ieco_seed1/summary.json"
+  },
+  {
+    "family": "clahe_db",
+    "seed": 2,
+    "accuracy": 0.47764379618902214,
+    "parameters": {
+      "bins": 256,
+      "blend": 0.0883664640847385,
+      "clip": 0.004214509756740363,
+      "domain": "db",
+      "family": "clahe_db",
+      "frequency_tiles": 4,
+      "time_tiles": 8
+    },
+    "candidate_id": "77fb478c393cece05c9ac51e6a504c72263f481cd4eb7faf9f70844e49bc3c34",
+    "summary": "source/replicate_19641939_20_clahe_db_ieco_seed2/summary.json"
+  },
+  {
+    "family": "gaussian_linear",
+    "seed": 0,
+    "accuracy": 0.3806549414730328,
+    "parameters": {
+      "blend": 0.4731214905474466,
+      "domain": "linear",
+      "family": "gaussian_linear",
+      "sigma_frequency": 0.6893066080961859,
+      "sigma_time": 0.7093089651581254
+    },
+    "candidate_id": "74ade128f95643b69124166d867a42d79f1d2f4af630f8f4d789b573ddcaeef5",
+    "summary": "source/replicate_19641939_24_gaussian_linear_ieco_seed0/summary.json"
+  },
+  {
+    "family": "gaussian_linear",
+    "seed": 1,
+    "accuracy": 0.3858420023330729,
+    "parameters": {
+      "blend": 0.6209464621844991,
+      "domain": "linear",
+      "family": "gaussian_linear",
+      "sigma_frequency": 0.5394544415966889,
+      "sigma_time": 0.7175819489498065
+    },
+    "candidate_id": "e6bbec88d0dbfbd1c1c173e64bbae150f2b5fcdcbaa82f4c130ccff2c55e7241",
+    "summary": "source/replicate_19641939_25_gaussian_linear_ieco_seed1/summary.json"
+  },
+  {
+    "family": "gaussian_linear",
+    "seed": 2,
+    "accuracy": 0.37662680487079436,
+    "parameters": {
+      "blend": 0.7656579031326693,
+      "domain": "linear",
+      "family": "gaussian_linear",
+      "sigma_frequency": 0.0710801931432968,
+      "sigma_time": 0.6129809164827535
+    },
+    "candidate_id": "c0efb9281982574f472e6637c0c7ac9874f773b38265baeed120bb465a6036b2",
+    "summary": "source/replicate_19641939_26_gaussian_linear_ieco_seed2/summary.json"
+  },
+  {
+    "family": "gamma",
+    "seed": 2,
+    "accuracy": 0.3728847203247916,
+    "parameters": {
+      "domain": "linear",
+      "family": "gamma",
+      "gamma": 0.7845109806673656
+    },
+    "candidate_id": "d6245373337e1e7fd3e6f417994883891ff52d88afbbabb29d3adcffb08cec9c",
+    "summary": "source/replicate_19641939_2_gamma_ieco_seed2/summary.json"
+  },
+  {
+    "family": "gaussian_db",
+    "seed": 0,
+    "accuracy": 0.5058994493462018,
+    "parameters": {
+      "blend": 1.0,
+      "domain": "db",
+      "family": "gaussian_db",
+      "sigma_frequency": 0.3281516420179735,
+      "sigma_time": 1.0
+    },
+    "candidate_id": "aee7d318b89266243a66252c6cdb7047fc9cb763b8d5f0c4be10a9d9e072a482",
+    "summary": "source/replicate_19641939_30_gaussian_db_ieco_seed0/summary.json"
+  },
+  {
+    "family": "gaussian_db",
+    "seed": 1,
+    "accuracy": 0.5178867578162129,
+    "parameters": {
+      "blend": 0.9465494050539995,
+      "domain": "db",
+      "family": "gaussian_db",
+      "sigma_frequency": 0.4119721098081578,
+      "sigma_time": 1.0
+    },
+    "candidate_id": "166d89eecfa4aa055dffda3ca85044b99c0c76c4178114ad2abb70262d2abab3",
+    "summary": "source/replicate_19641939_31_gaussian_db_ieco_seed1/summary.json"
+  },
+  {
+    "family": "gaussian_db",
+    "seed": 2,
+    "accuracy": 0.5210428807241769,
+    "parameters": {
+      "blend": 1.0,
+      "domain": "db",
+      "family": "gaussian_db",
+      "sigma_frequency": 0.4012214005450361,
+      "sigma_time": 1.0
+    },
+    "candidate_id": "f1bfef026cb0f02afd864446d92f74683dc5afbb141a7ddff0098489b7118ab9",
+    "summary": "source/replicate_19641939_32_gaussian_db_ieco_seed2/summary.json"
+  },
+  {
+    "family": "log",
+    "seed": 0,
+    "accuracy": 0.3525502736067079,
+    "parameters": {
+      "a": 1.1058494660778126,
+      "domain": "linear",
+      "family": "log"
+    },
+    "candidate_id": "3a63c92751461ffe1741ce624d74b8a92fc7672149b9b0e0014ecd89c1301c86",
+    "summary": "source/replicate_19641939_6_log_ieco_seed0/summary.json"
+  },
+  {
+    "family": "log",
+    "seed": 1,
+    "accuracy": 0.3538120457948054,
+    "parameters": {
+      "a": 1.270862091895294,
+      "domain": "linear",
+      "family": "log"
+    },
+    "candidate_id": "cbcdfc19ed06157019f65b800b0ed00435d618b1e32d26b7c7c316ca1efb9b3b",
+    "summary": "source/replicate_19641939_7_log_ieco_seed1/summary.json"
+  },
+  {
+    "family": "log",
+    "seed": 2,
+    "accuracy": 0.3501716424757212,
+    "parameters": {
+      "a": 1.0,
+      "domain": "linear",
+      "family": "log"
+    },
+    "candidate_id": "1fda92abc2a9a231aab2ed5165a66fcce5611d43cd5e37f5a328a452d6c776c6",
+    "summary": "source/replicate_19641939_8_log_ieco_seed2/summary.json"
+  },
+  {
+    "family": "clahe_linear",
+    "seed": 0,
+    "accuracy": 0.3701610207733361,
+    "parameters": {
+      "bins": 256,
+      "blend": 0.15769452285143415,
+      "clip": 0.0010043364653749979,
+      "domain": "linear",
+      "family": "clahe_linear",
+      "frequency_tiles": 4,
+      "time_tiles": 8
+    },
+    "candidate_id": "5eef54f147f14c2734c6baa37abb818b65b35904696d33e6af014dfa312a4d5c",
+    "summary": "source/replicate_clahe_fix_v1_ieco_seed0/summary.json"
+  }
+]

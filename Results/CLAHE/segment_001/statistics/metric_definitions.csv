@@ -1,0 +1,76 @@
+metric,units,project_relevance,definition,interpretation
+cnr,dimensionless,Transmission detection,(mean(S)-mean(B))/sqrt(var(S)+var(B)); population variances,Higher separation; not RF SNR; can rise from detail loss.
+cnr_gain,ratio,Relative contrast change,Output CNR divided by same-domain baseline CNR,Above 1 improves this diagnostic only.
+pixel_auc,0 to 1,Intensity separability,"P(signal pixel > background pixel), half credit for ties",Higher; not detector AP or classifier accuracy.
+tpr_at_1pct_fpr,fraction,Weak transmission visibility,Fraction of signal interior strictly greater than the per-image 99th percentile of background (higher quantile method),"Higher; diagnostic threshold is annotation-calibrated, not a deployable detector."
+actual_fpr,fraction,Verify threshold operating point,Fraction of background strictly exceeding the diagnostic threshold,At most 1%; ties can make it much lower.
+robust_separation,normalized intensity,Weak-signal separation,P10(signal)-P99(background),Positive means most signal exceeds nearly all background.
+frequency_boundary_jump,normalized intensity,Bandwidth boundary visibility,Mean inside-minus-outside intensity in two-pixel strips on each visible frequency edge; equal average per event,"Higher positive contrast; absent sides are excluded, not zero."
+time_boundary_jump,normalized intensity,Burst timing visibility,Same inside-minus-outside strip contrast at visible start/end time boundaries,Higher positive contrast; clipped image boundaries excluded.
+ssim_global,SSIM,Overall structural change,"7x7 structural similarity to same-domain baseline, data_range=1","Fidelity measure, not clean-reference image quality; background dominates whole-image values."
+ssim_signal,SSIM,Transmission structure preservation,Mean 7x7 SSIM map where the complete window is inside an annotated box and the image,Higher means less change; not evidence of identity separability.
+signal_rank_retention,Spearman rho,Within-burst intensity ordering,Correlation between baseline and output values in the same signal interior,"Higher retention, not transmitter classification accuracy."
+signal_entropy_bits,bits,Intensity diversity within transmissions,"Shannon entropy of 256 fixed-width bins across [0,1]",Neither maximize nor minimize blindly; quantization and nuisance variation affect it.
+background_entropy_bits,bits,Background variation,Same fixed-bin entropy in guarded background,Higher may reflect amplified noise/interference.
+signal_dynamic_range_90,normalized intensity,Within-transmission detail spread,P95(signal)-P5(signal),Interpret with saturation and fidelity; no universal optimal direction.
+signal_std,normalized intensity,RMS intensity contrast,Population standard deviation inside signal mask,"Contrast change, not RF SNR."
+signal_gradient_gain,ratio,Fine image detail change,Mean Sobel magnitude in transmission interiors divided by baseline,Both RF detail and random variation contribute.
+background_gradient_gain,ratio,High-frequency nuisance amplification,Mean Sobel magnitude in guarded background divided by baseline,Large increase is undesirable; zero may instead mean quantization loss.
+background_highpass_gain,ratio,Fine background variation amplification,"RMS(image-Gaussian(image,sigma=1px)) in background divided by baseline",Cannot be interpreted as physical noise without a clean reference.
+signal_near_ceiling_pct,percent,Intensity compression risk,100 * fraction of interior pixels >=0.99,Large values indicate compression near the display ceiling.
+signal_near_floor_pct,percent,Weak-detail loss risk,100 * fraction of interior pixels <=0.01,Low intensities alone are not failure; compare with baseline and quantization.
+signal_unique_levels,count,Quantization audit,Exact distinct float values inside signal interior,More values do not necessarily mean useful fingerprint information.
+background_unique_levels,count,Quantization audit,Exact distinct float values in guarded background,"One level documents collapse, not demonstrated denoising."
+signal_rmse,normalized intensity,Transformation magnitude,sqrt(mean((output-input)^2)) in signal interior,Fidelity only. Input is not a noise-free target.
+temporal_profile_correlation,Pearson r,Temporal envelope preservation,Correlation of baseline and output mean-intensity-per-time-row profiles,"Higher preserves global burst timing pattern, not fingerprint separability."
+spectral_profile_correlation,Pearson r,Spectral envelope preservation,Correlation of baseline and output mean-intensity-per-frequency-column profiles,Higher preserves global occupied-band shape.
+detection_pareto,boolean,Detection tradeoff shortlist,"Nondominated within source/domain on CNR, threshold TPR, and mean frequency boundary jump, including baseline","No weighted score; excludes texture and artifact criteria, so not a training ranking."
+background_std_gain,ratio,Background amplification,Output population background standard deviation / same-domain baseline,High means more variation; zero can mean quantization loss.
+domain,metadata,Configuration and provenance,"linear: min-max normalized linear power; db: log power clipped to [-140,-30] dB and mapped to [0,1]","Recorded configuration, identifier or provenance."
+sample,metadata,Configuration and provenance,Source category: controller or drone,"Recorded configuration, identifier or provenance."
+variant,metadata,Configuration and provenance,Unique processing configuration name within the sample and domain,"Recorded configuration, identifier or provenance."
+method,metadata,Configuration and provenance,Unprocessed baseline or CLAHE,"Recorded configuration, identifier or provenance."
+tile_grid,tiles per axis,Configuration and provenance,"Number of contextual tiles per axis; 4x4, 8x8 or 16x16 on a 512x512 image",Missing baseline filter parameters are blank.
+clip_limit,normalized fraction,Configuration and provenance,scikit-image normalized CLAHE clip limit; not interchangeable with other implementations,Missing baseline filter parameters are blank.
+histogram_bins,bins,Configuration and provenance,Number of histogram bins used by CLAHE; 256 for these applications,Missing baseline filter parameters are blank.
+processing_seconds,seconds,Configuration and provenance,Previously recorded CLAHE processing time; excludes loading and rendering,"Recorded configuration, identifier or provenance."
+segment,index,Configuration and provenance,One-based source segment index; 1 for this experiment,"Recorded configuration, identifier or provenance."
+segment_ms,ms,Configuration and provenance,Duration of the analyzed segment in milliseconds,"Recorded configuration, identifier or provenance."
+source_file,metadata,Configuration and provenance,Original MAT capture filename,"Recorded configuration, identifier or provenance."
+event,index,Configuration and provenance,One-based annotated transmission box within the segment,"Recorded configuration, identifier or provenance."
+quantization_flag,metadata,Configuration and provenance,Explicit finding when all guarded-background pixels have one exact intensity,"Recorded configuration, identifier or provenance."
+signal_pixels,pixels,Measurement support,Number of pixels contributing to the named region or valid SSIM centres,Pixels are correlated and are not independent captures.
+background_pixels,pixels,Measurement support,Number of pixels contributing to the named region or valid SSIM centres,Pixels are correlated and are not independent captures.
+ssim_signal_pixels,pixels,Measurement support,Number of pixels contributing to the named region or valid SSIM centres,Pixels are correlated and are not independent captures.
+ssim_valid_pixels,pixels,Measurement support,Number of pixels contributing to the named region or valid SSIM centres,Pixels are correlated and are not independent captures.
+signal_mean,normalized intensity,Intensity distribution,signal mean inside the respective fixed annotation mask; std uses population definition,Compare within the same input domain.
+background_mean,normalized intensity,Intensity distribution,background mean inside the respective fixed annotation mask; std uses population definition,Compare within the same input domain.
+background_std,normalized intensity,Intensity distribution,background std inside the respective fixed annotation mask; std uses population definition,Compare within the same input domain.
+threshold_at_1pct_fpr,normalized intensity,Diagnostic detection threshold,"P99 of the guarded background, with higher quantile convention","Different for each output; annotation-calibrated, not a trained operating threshold."
+signal_below_bg_median_pct,percent,Quantization and weak-signal overlap,100 * fraction of signal pixels <= median background,Higher indicates more overlap under this brightness diagnostic.
+signal_sobel_mean,normalized intensity per pixel,Spatial variation,"Mean hypot(Sobel(time)/8,Sobel(frequency)/8) inside named region",Includes both structure and random variation.
+background_sobel_mean,normalized intensity per pixel,Spatial variation,"Mean hypot(Sobel(time)/8,Sobel(frequency)/8) inside named region",Includes both structure and random variation.
+signal_highpass_rms,normalized intensity,Fine spatial variation,"sqrt(mean((image-Gaussian(image,sigma=1pixel))^2)) inside named region",Includes both detail and nuisance variation.
+background_highpass_rms,normalized intensity,Fine spatial variation,"sqrt(mean((image-Gaussian(image,sigma=1pixel))^2)) inside named region",Includes both detail and nuisance variation.
+time_boundary_jump_gain,ratio,Boundary visibility,Boundary jump divided by the matching same-domain baseline value,"Higher stronger signed contrast, not localization accuracy."
+time_boundary_measured_sides,count,Boundary support,Number of measured sides across events; omit sides truncated by image limits or without unlabeled exterior,No invented values for absent sides.
+time_measured_sides,count,Individual boundary support,Number of measured sides of this event in the named direction,At most two; image-truncated sides omitted.
+frequency_boundary_jump_gain,ratio,Boundary visibility,Boundary jump divided by the matching same-domain baseline value,"Higher stronger signed contrast, not localization accuracy."
+frequency_boundary_measured_sides,count,Boundary support,Number of measured sides across events; omit sides truncated by image limits or without unlabeled exterior,No invented values for absent sides.
+frequency_measured_sides,count,Individual boundary support,Number of measured sides of this event in the named direction,At most two; image-truncated sides omitted.
+signal_glcm_frequency_contrast,dimensionless,Texture in signal,"sum P(i,j)*(i-j)^2 / 31^2; symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_frequency_homogeneity,dimensionless,Texture in signal,"sum P(i,j)/(1+(i-j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_frequency_energy,dimensionless,Texture in signal,"sqrt(sum P(i,j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_frequency_correlation,dimensionless,Texture in signal,"Correlation of the two gray levels under P; symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_time_contrast,dimensionless,Texture in signal,"sum P(i,j)*(i-j)^2 / 31^2; symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_time_homogeneity,dimensionless,Texture in signal,"sum P(i,j)/(1+(i-j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_time_energy,dimensionless,Texture in signal,"sqrt(sum P(i,j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+signal_glcm_time_correlation,dimensionless,Texture in signal,"Correlation of the two gray levels under P; symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_frequency_contrast,dimensionless,Texture in background,"sum P(i,j)*(i-j)^2 / 31^2; symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_frequency_homogeneity,dimensionless,Texture in background,"sum P(i,j)/(1+(i-j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_frequency_energy,dimensionless,Texture in background,"sqrt(sum P(i,j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_frequency_correlation,dimensionless,Texture in background,"Correlation of the two gray levels under P; symmetric, normalized, 32 fixed levels; adjacent pairs along frequency, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_time_contrast,dimensionless,Texture in background,"sum P(i,j)*(i-j)^2 / 31^2; symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_time_homogeneity,dimensionless,Texture in background,"sum P(i,j)/(1+(i-j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_time_energy,dimensionless,Texture in background,"sqrt(sum P(i,j)^2); symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
+background_glcm_time_correlation,dimensionless,Texture in background,"Correlation of the two gray levels under P; symmetric, normalized, 32 fixed levels; adjacent pairs along time, both inside mask","Descriptor, not a quality score. Compare with matching baseline and the other direction."
